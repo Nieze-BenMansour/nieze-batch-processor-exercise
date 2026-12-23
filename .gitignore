@@ -1,0 +1,31 @@
+# .NET build outputs
+bin/
+obj/
+TestResults/
+*.trx
+coverage*.xml
+coverage*.json
+
+# Local SQLite database files (auto-seeded on first run)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# IDEs & editors
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Internal interview guides (never commit to candidate repo)
+INTERVIEWER_GUIDE.md
+INTERVIEWEE_GUIDE.md

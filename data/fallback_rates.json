@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "source": "ECB Reference Rates (Static Fallback)",
+    "targetCurrency": "EUR",
+    "note": "Fallback FX rates to EUR in case the live Frankfurter API is unreachable or rate-limited during local development."
+  },
+  "ratesByDate": {
+    "2025-03-03": { "EUR": 1.0, "USD": 0.9542, "GBP": 1.2118, "CHF": 1.0635, "JPY": 0.00634 },
+    "2025-03-04": { "EUR": 1.0, "USD": 0.9498, "GBP": 1.2094, "CHF": 1.0661, "JPY": 0.00638 },
+    "2025-03-05": { "EUR": 1.0, "USD": 0.9331, "GBP": 1.1985, "CHF": 1.0512, "JPY": 0.00626 },
+    "2025-03-06": { "EUR": 1.0, "USD": 0.9255, "GBP": 1.1942, "CHF": 1.0489, "JPY": 0.00624 },
+    "2025-03-07": { "EUR": 1.0, "USD": 0.9217, "GBP": 1.1910, "CHF": 1.0475, "JPY": 0.00623 },
+    "2025-03-10": { "EUR": 1.0, "USD": 0.9234, "GBP": 1.1921, "CHF": 1.0490, "JPY": 0.00627 },
+    "2025-03-11": { "EUR": 1.0, "USD": 0.9168, "GBP": 1.1865, "CHF": 1.0442, "JPY": 0.00621 },
+    "2025-03-12": { "EUR": 1.0, "USD": 0.9182, "GBP": 1.1890, "CHF": 1.0431, "JPY": 0.00619 },
+    "2025-03-13": { "EUR": 1.0, "USD": 0.9205, "GBP": 1.1904, "CHF": 1.0458, "JPY": 0.00622 },
+    "2025-03-14": { "EUR": 1.0, "USD": 0.9191, "GBP": 1.1888, "CHF": 1.0449, "JPY": 0.00620 }
+  },
+  "defaultRatesToEur": {
+    "EUR": 1.0,
+    "USD": 0.9200,
+    "GBP": 1.1900,
+    "CHF": 1.0450,
+    "JPY": 0.00620
+  }
+}
